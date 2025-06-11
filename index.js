@@ -49,6 +49,7 @@ async function run() {
         //  POST new plant
         app.post( "/plants", async ( req, res ) => {
             const newPlant = req.body;
+            newPlant.createdAt = new Date().toISOString();
             const result = await plantCollection.insertOne( newPlant );
             res.send( result );
         } );
