@@ -10,6 +10,8 @@ const port = process.env.PORT || 3000;
 app.use( cors() );
 app.use( express.json() );
 
+console.log(process.env.DB_USER)
+
 
 // MongoDB URI
 const uri = "mongodb+srv://plantCareTrackerDBUser:uUaaSZJ9sxBDyY0m@cluster0.9mjpgcl.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
