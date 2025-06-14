@@ -14,8 +14,8 @@ console.log(process.env.DB_USER)
 console.log(process.env.DB_PASS)
 
 
-// MongoDB URI
-const uri = "mongodb+srv://plantCareTrackerDBUser:uUaaSZJ9sxBDyY0m@cluster0.9mjpgcl.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
+
+const uri = `mongodb+srv://${process.env.DB_USER}:${process.env.DB_PASS}@cluster0.9mjpgcl.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0`;
 
 // MongoDB client
 const client = new MongoClient( uri, {
