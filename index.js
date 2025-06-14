@@ -9,7 +9,6 @@ app.use( cors() );
 app.use( express.json() );
 
 
-
 // MongoDB URI
 const uri = "mongodb+srv://plantCareTrackerDBUser:uUaaSZJ9sxBDyY0m@cluster0.9mjpgcl.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
 
